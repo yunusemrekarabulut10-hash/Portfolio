@@ -4,44 +4,46 @@
   <title>contact</title>
   <meta charset="UTF-8">
   <link rel="stylesheet" href="css_project.1/contact.css">
-</head>
+  <script defer src="javascript/contact.js"></script>
+</head> 
+
 <body>
 <nav>
-  <img src="images/logo.png" alt="logo" id="logo">
+  <img onclick="logo_alert()" src="images/logo.png" alt="logo" id="logo" cursor="pointer">
 
   <a href="index.html" title="home" target="_self" cursor="pointer">
-  <button id="home" class="button">home</button>
+  <button id="button_home" class="button">home</button>
   </a> 
 
   <a href="vaardigheden.html" title="vaardigheden" target="_self" cursor="pointer">
-  <button id="page_1" class="button">vaardigheden</button>
+  <button id="button_vaardigheden" class="button">vaardigheden</button>
   </a>
 
   <a href="uitkomst.html" title="uitkomst" target="_self" cursor="pointer">
-  <button id="page_2" class="button">uitkomst</button>
+  <button id="button_uitkomst" class="button">uitkomst</button>
   </a>
 
   <a href="contact.html" title="contact" target="_self" cursor="pointer">
-  <button id="page_3" class="button">contact</button>
+  <button id="button_contact" class="button">contact</button>
   </a>
 </nav>
 
 <header>
-  <h1 id="title_1">Contact</h1>
+  <h1 id="title_main">Contact</h1>
   
-  <section id="alinea_1_">
-    <p id="alinea_1">
+  <section id="section_header">
+    <p id="alinea_vragen">
       Via deze pagina kunt u als lezer vragen/tips vertursen naar de eigenaar van deze webpagina, en een reactie terug. Bedank voor uw aandacht en
       feedback over onze webpagina.
     </p>
   
-    <img id="foto" src="images/contact.jpg" alt="blaatje waarop staat contact us en erom heen koffie, leptop, potlood, gum en punten slijper 
-    op een houten tafel">
+    <img id="foto" src="images/contact.jpg" 
+    alt="blaatje waarop staat contact us en erom heen koffie, leptop, potlood, gum en punten slijper op een houten tafel">
   </section>
 </header>
 
 <main>
-  <section id="section_3">
+  <section id="section_info">
     <section id="table">
       <table>
         <th><td>andere soorten manieren:</td></th>

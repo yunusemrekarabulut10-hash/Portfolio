@@ -17,40 +17,7 @@ nav{
   border-radius: 100px;
 }
 
-#page_1{
-  height: 80px;
-  width: 190px;
-  margin-top: 10px;
-  border: 0px;
-  font-size: 20px;
-  background-color: lightskyblue;
-  color: blue;
-  border-radius: 20px;
-}
-
-#page_2{
-  height: 80px;
-  width: 190px;
-  margin-top: 10px;
-  border: 0px;
-  font-size: 20px;
-  background-color: lightskyblue;
-  color: blue;
-  border-radius: 20px;
-}
-
-#page_3{
-  height: 80px;
-  width: 190px;
-  margin-top: 10px;
-  border: 0px;
-  font-size: 20px;
-  background-color: lightskyblue;
-  color: blue;
-  border-radius: 20px;
-}
-
-#home{
+#button_home{
   height: 80px;
   width: 190px;
   margin-top: 10px;
@@ -61,36 +28,66 @@ nav{
   border-radius: 20px;
 }
 
-.button:active{
-  opacity: 0.7;
-}
-
-#home:hover{
+#button_home:hover{
   background-color: lightskyblue;
   color: darkblue;
   border: 3px;
 }
 
-#page_3:hover{
+#button_vaardigheden{
+  height: 80px;
+  width: 190px;
+  margin-top: 10px;
+  border: 0px;
+  font-size: 20px;
+  background-color: lightskyblue;
+  color: blue;
+  border-radius: 20px;
+}
+
+#button_vaardigheden:hover{
   background-color: darkblue;
   border: 3px;
   color: white;
 }
 
-#page_2:hover{
+#button_uitkomst{
+  height: 80px;
+  width: 190px;
+  margin-top: 10px;
+  border: 0px;
+  font-size: 20px;
+  background-color: lightskyblue;
+  color: blue;
+  border-radius: 20px;
+}
+
+#button_uitkomst:hover{
   background-color: darkblue;
   border: 3px;
   color: white;
 }
 
-#page_1:hover{
-  background-color: darkblue;
-  border: 3px;
-  color: white;
-}
-
-#page_3{
+#button_contact{
+  height: 80px;
+  width: 190px;
+  margin-top: 10px;
   margin-right: 500px;
+  border: 0px;
+  font-size: 20px;
+  background-color: lightskyblue;
+  color: blue;
+  border-radius: 20px;
+}
+
+#button_contact:hover{
+  background-color: darkblue;
+  border: 3px;
+  color: white;
+}
+
+.button:active{
+  opacity: 0.7;
 }
 
 /*---------------------------------------------------------------navbar_end---------------------------------------------------------------*/
@@ -102,7 +99,7 @@ nav{
   font-size: 50px;
 }
 
-#plaatje{
+#plaatje_programeren{
   border-radius: 5px;
 }
 
@@ -111,7 +108,7 @@ nav{
   width: 500px;
 }
 
-#title_1{
+#title_over_mij{
   margin-left: 200px;
 }
 
@@ -121,14 +118,11 @@ nav{
   margin-bottom: 50px;
 }
 
-#alinea_1{
+#alinea_over_mij{
   background-color: lightgray;
   width: 550px;
   height: 280px;
-  padding-right: 10px;
-  padding-left: 10px;
-  padding-bottom: 10px;
-  padding-top: 10px;
+  padding: 10px;
   border-radius: 10px;
 }
 
@@ -149,16 +143,13 @@ nav{
   height: 200px;
 }
 
-#title_2{
+#title_projecten{
   margin-left: 90px;
 }
 
-#alinea_2{
+#alinea_projecten{
   background-color: lightgray;
-  padding-bottom: 10px;
-  padding-top: 10px;
-  padding-right: 10px;
-  padding-left: 10px;
+  padding: 10px;
   border-radius: 5px;
   height: 90px;
 }
@@ -168,23 +159,20 @@ nav{
   border-radius: 5px;
 }
 
-#foto_3{
+#foto_werk{
   position: relative;
   left: 90px;
   width: 200px;
   height: 200px;
 }
 
-#title_3{
+#title_werk{
   margin-left: 155px;
 }
 
-#alinea_3{
+#alinea_werk{
   background-color: lightgray;
-  padding-bottom: 10px;
-  padding-top: 10px;
-  padding-right: 10px;
-  padding-left: 10px;
+  padding: 10px;
   border-radius: 5px;
   height: 90px;
 }
@@ -194,28 +182,25 @@ nav{
   border-radius: 5px;
 }
 
-#foto_4{
+#foto_vissen{
   position: relative;
   height: 200px;
   width: 200px;
   left: 90px;
 }
 
-#title_4{
+#title_vissen{
   margin-left: 150px;
 }
 
-#alinea_4{
+#alinea_vissen{
   background-color: lightgray;
-  padding-bottom: 10px;
-  padding-top: 10px;
-  padding-right: 10px;
-  padding-left: 10px;
+  padding: 10px;
   border-radius: 5px;
   height: 90px;
 }
 
-#section_2{
+#section_hobbys{
   display: flex;
   justify-content: space-around;
 }
@@ -234,14 +219,14 @@ footer{
   padding-bottom: 10px;
 }
 
-#links{
+#footer_links{
   display: flex;
   flex-direction: column;
 }
 
 /*-------------------------------------------------------------footer_end-------------------------------------------------------------------*/
 
-@media(min-width: 600px;){
+@media(min-width: 1500px){
   nav{
     display: flex;
     flex-direction: column;

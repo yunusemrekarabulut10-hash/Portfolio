@@ -8,7 +8,7 @@ nav{
   border-radius: 5px;
   position: sticky;
   top: 0;
-  z-index: 100;
+  z-index: 100; 
 }
 
 #logo{
@@ -17,40 +17,7 @@ nav{
   border-radius: 100px;
 }
 
-#page_1{
-  height: 80px;
-  width: 190px;
-  margin-top: 10px;
-  border: 0px;
-  font-size: 20px;
-  background-color: lightskyblue;
-  color: blue;
-  border-radius: 20px;
-}
-
-#page_2{
-  height: 80px;
-  width: 190px;
-  margin-top: 10px;
-  border: 0px;
-  font-size: 20px;
-  background-color: lightskyblue;
-  color: blue;
-  border-radius: 20px;
-}
-
-#page_3{
-  height: 80px;
-  width: 190px;
-  margin-top: 10px;
-  border: 0px;
-  font-size: 20px;
-  background-color: darkblue;
-  color: white;
-  border-radius: 20px;
-}
-
-#home{
+#button_home{
   height: 80px;
   width: 190px;
   margin-top: 10px;
@@ -61,14 +28,56 @@ nav{
   border-radius: 20px;
 }
 
-.button:active{
-  opacity: 0.7;
-}
-
-#home:hover{
+#button_home:hover{
   background-color: darkblue;
   color: white;
   border: 3px;
+}
+
+#button_vaardigheden{
+  height: 80px;
+  width: 190px;
+  margin-top: 10px;
+  border: 0px;
+  font-size: 20px;
+  background-color: lightskyblue;
+  color: blue;
+  border-radius: 20px;
+}
+
+#button_vaardigheden:hover{
+  background-color: darkblue;
+  border: 3px;
+  color: white;
+}
+
+#button_uitkomst{
+  height: 80px;
+  width: 190px;
+  margin-top: 10px;
+  border: 0px;
+  font-size: 20px;
+  background-color: lightskyblue;
+  color: blue;
+  border-radius: 20px;
+}
+
+#button_uitkomst:hover{
+  background-color: darkblue;
+  border: 3px;
+  color: white;
+}
+
+#button_contact{
+  height: 80px;
+  width: 190px;
+  margin-top: 10px;
+  margin-right: 500px;
+  border: 0px;
+  font-size: 20px;
+  background-color: darkblue;
+  color: white;
+  border-radius: 20px;
 }
 
 #page_3:hover{
@@ -77,35 +86,21 @@ nav{
   color: darkblue;
 }
 
-#page_2:hover{
-  background-color: darkblue;
-  border: 3px;
-  color: white;
-}
-
-#page_1:hover{
-  background-color: darkblue;
-  border: 3px;
-  color: white;
-}
-
-#page_3{
-  margin-right: 500px;
+.button:active{
+  opacity: 0.7;
 }
 
 /*------------------------------------------------------------navbar_end------------------------------------------------------------------*/
 
 /*---------------------------------------------------------------main---------------------------------------------------------------------*/
-#title_1{
+#title_main{
   text-align: center;
+  font-size: 50px;
 }
 
-#alinea_1{
+#alinea_vragen{
   background-color: lightgray;
-  padding-bottom: 10px;
-  padding-top: 10px;
-  padding-left: 10px;
-  padding-right: 10px; 
+  padding: 10px;
   margin-right: 300px;
   margin-left: 100px;
   border-radius: 10px;
@@ -120,12 +115,12 @@ nav{
   border-radius: 10px;
 }
 
-#alinea_1_{
+#section_header{
   display: flex;
   justify-content: space-around;
 }
 
-#section_3{
+#section_info{
   display: flex;
   justify-content: space-around;
   height: 450px;
@@ -174,7 +169,7 @@ footer{
 
 /*--------------------------------------------------------------footer_end-----------------------------------------------------------------*/
 
-@media(min-width: 600px;){
+@media(min-width: 1500px){
   nav{
     display: flex;
     flex-direction: column;
