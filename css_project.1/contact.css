@@ -72,7 +72,7 @@ nav{
   height: 80px;
   width: 190px;
   margin-top: 10px;
-  margin-right: 500px;
+  margin-right: 300px;
   border: 0px;
   font-size: 20px;
   background-color: darkblue;
@@ -80,10 +80,27 @@ nav{
   border-radius: 20px;
 }
 
-#page_3:hover{
+#button_contact:hover{
   background-color: lightskyblue;
   border: 3px;
   color: darkblue;
+}
+
+#light-dark-mode{
+  height: 80px;
+  width: 190px;
+  margin-top: 10px;
+  border: 0px;
+  font-size: 20px;
+  background-color: lightskyblue;
+  color: blue;
+  border-radius: 20px;
+}
+
+#light-dark-mode:hover{
+  background-color: darkblue;
+  border: 3px;
+  color: white;
 }
 
 .button:active{
@@ -123,7 +140,7 @@ nav{
 #section_info{
   display: flex;
   justify-content: space-around;
-  height: 450px;
+  height: 450px; 
 }
 
 #table{
@@ -180,4 +197,32 @@ footer{
     top: 0;
     z-index: 100;
   }
+}
+
+/*---------------------------------------------------------------dark_mode------------------------------------------------------------------*/
+
+body{
+  background-color: white;
+  color: black;
+}
+
+.dark-mode{
+  background-color: black;
+  color: white;
+}
+
+.dark-mode nav{
+  background-color: darkgray;
+}
+
+.dark-mode footer{
+  background-color: darkgray;
+  color: black;
+}
+
+.dark-mode #alinea_vragen,
+.dark-mode #table,
+.dark-mode #vragen
+{
+  color: black;
 }
