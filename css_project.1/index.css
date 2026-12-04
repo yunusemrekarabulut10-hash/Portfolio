@@ -72,7 +72,7 @@ nav{
   height: 80px;
   width: 190px;
   margin-top: 10px;
-  margin-right: 500px;
+  margin-right: 300px;
   border: 0px;
   font-size: 20px;
   background-color: lightskyblue;
@@ -81,6 +81,23 @@ nav{
 }
 
 #button_contact:hover{
+  background-color: darkblue;
+  border: 3px;
+  color: white;
+}
+
+#light-dark-mode{
+  height: 80px;
+  width: 190px;
+  margin-top: 10px;
+  border: 0px;
+  font-size: 20px;
+  background-color: lightskyblue;
+  color: blue;
+  border-radius: 20px;
+}
+
+#light-dark-mode:hover{
   background-color: darkblue;
   border: 3px;
   color: white;
@@ -226,10 +243,12 @@ footer{
 
 /*-------------------------------------------------------------footer_end-------------------------------------------------------------------*/
 
-@media(min-width: 1500px){
+@media(max-width: 700px){
   nav{
     display: flex;
     flex-direction: column;
+    align-items: center;
+    gap: 10px;
     margin-bottom: 10px;
     background-color: lightgray;
     border-radius: 5px;
@@ -237,4 +256,106 @@ footer{
     top: 0;
     z-index: 100;
   }
+
+  #button_home,
+  #button_vaardigheden,
+  #button_uitkomst,
+  #button_contact,
+  #light-dark-mode{
+    box-sizing: border-box;
+    width: 300px;
+    height: 55px;
+    margin: 0;
+    font-size: 18px;
+  }
+
+  #logo{
+    width: 70px;
+    height: 70px;
+  }
+
+  #home_text{
+    margin: 24px 0;
+    text-align: center;
+    font-size: clamp(30px, 8vw, 42px);
+  }
+
+  #over_mij,
+  #anders,
+  #section_hobbys{
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    padding: 0 12px;
+  }
+
+  #title_over_mij,
+  #title_projecten,
+  #title_werk,
+  #title_vissen{
+    margin-left: 0;
+    text-align: center;
+  }
+
+  #alinea_over_mij,
+  #alinea_projecten,
+  #alinea_werk,
+  #alinea_vissen,
+  #basis,
+  #plaatje_programeren,
+  #projecten,
+  #werk,
+  #vissen{
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+  }
+
+  #foto_2,
+  #foto_werk,
+  #foto_vissen{
+    display: block;
+    position: static;
+    width: min(200px, 100%);
+    height: auto;
+    margin: 0 auto;
+  }
+
+  footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    background-color: darkgray;
+    margin-top: 50px;
+    padding: 12px;
+    overflow-wrap: anywhere;
+  }
+
+  #footer_links{
+    align-items: center;
+  }
 }
+
+/*---------------------------------------------------------------dark_mode------------------------------------------------------------------*/
+
+body{
+  background-color: white;
+  color: black;
+}
+
+.dark-mode{
+  background-color: black;
+  color: white;
+}
+
+.dark-mode #alinea_over_mij,
+.dark-mode #section_hobbys{
+color: black;
+}
+
+.dark-mode footer,
+.dark-mode nav{
+  background-color: darkgray;
+} 
