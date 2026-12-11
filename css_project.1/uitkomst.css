@@ -17,7 +17,23 @@ nav{
   border-radius: 100px;
 }
 
-#button_home{
+#burger_menu{
+  border: 0px;
+  background-color: lightgray;
+  font-size: 50px;
+  padding: 0px;
+}
+
+#timer{
+  font-size: 20px;
+  margin-top: 35px;
+}
+
+#buttons{
+  display: none;
+}
+
+#button_uitkomst{
   height: 80px;
   width: 190px;
   margin-top: 10px;
@@ -28,7 +44,7 @@ nav{
   border-radius: 20px;
 }
 
-#button_home:hover{
+#button_uitkomst:hover{
   background-color: lightskyblue;
   color: darkblue;
   border: 3px;
@@ -137,6 +153,7 @@ footer{
 body{
   background-color: white;
   color: black;
+  margin: 0px;
 }
 
 .dark-mode{
@@ -144,7 +161,8 @@ body{
   color: white;
 }
 
-.dark-mode nav{
+.dark-mode nav
+.dark-mode #burger_menu{
   background-color: darkgray;
 }
 
@@ -154,6 +172,7 @@ body{
 }
 
 .dark-mode #section_alinea,
-.dark-mode #alinea_deze_website{
+.dark-mode #alinea_deze_website,
+.dark-mode #timer{
   color: black;
 }

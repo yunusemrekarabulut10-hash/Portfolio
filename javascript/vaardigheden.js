@@ -1,13 +1,15 @@
-function logo_alert(){
+/*-------------------------------------------------------------cookies-----------------------------------------------------------------*/
+alert("deze website maakt gebruik van cookies door op ok te klikken ga je akkoord.")
+console.log("Gebruiker accepteert cookies.")
+
+/*-----------------------------------------------------------cookies_end---------------------------------------------------------------*/
+/*------------------------------------------------------------logo_alert---------------------------------------------------------------*/
+function logo_alert() {
   alert("dit doet niks")
+  console.log("Gebruiker probeert op de logo te klikken.")
 }
 
-function light_dark_mode (){
-  var element = document.body;
-  element.classList.toggle("dark-mode");
-  console.log("Gebruiker heeft light/dark mode knop gedrukt.")
-} 
-
+/*----------------------------------------------------------logo_alert_end-------------------------------------------------------------*/
 /*--------------------------------------------------------------burger-----------------------------------------------------------------*/
 
 function burger_menu() {
