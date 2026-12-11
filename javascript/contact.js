@@ -52,3 +52,11 @@ function burger_menu() {
 }
 
 /*--------------------------------------------------------burger_menu_end---------------------------------------------------------------*/
+/*--------------------------------------------------------formulier_sturen--------------------------------------------------------------*/
+function send(event) {
+  event.preventDefault();
+
+  alert("bedankt voor het verzenden van uw feedback");
+  console.log("gebruiker heeft feedback gestuurt");
+  event.currentTarget.reset();
+}

@@ -62,7 +62,7 @@
       </table>
     </section>
 
-    <section id="vragen">
+    <form id="vragen" onsubmit="send(event)">
       <label for="voornaam">voornaam:</label>
       <br>
       <input type="text" id="voornaam" name="voornaam">
@@ -72,7 +72,7 @@
       <br>
       <input type="text" id="achternaam" name="achternaam">
       <br>
-
+  
       <label for="e-mail">e-mail:</label>
       <br>
       <input type="email" id="e-mail" name="e-mail">
@@ -80,11 +80,11 @@
 
       <label for="vraag">vraag:</label>
       <br>
-      <textarea id="vraag" name="vraag">schrijf hier</textarea>
+      <textarea id="vraag" name="vraag" placeholder="schrijf hier"></textarea>
       <br>
 
       <input type="submit" value="inschrijven">
-    </section>
+    </form>
   </section>
 </main>
 

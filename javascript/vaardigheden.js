@@ -1,8 +1,3 @@
-/*-------------------------------------------------------------cookies-----------------------------------------------------------------*/
-alert("deze website maakt gebruik van cookies door op ok te klikken ga je akkoord.")
-console.log("Gebruiker accepteert cookies.")
-
-/*-----------------------------------------------------------cookies_end---------------------------------------------------------------*/
 /*------------------------------------------------------------logo_alert---------------------------------------------------------------*/
 function logo_alert() {
   alert("dit doet niks")
@@ -25,7 +20,7 @@ function burger_menu() {
 /*------------------------------------------------------------countdown----------------------------------------------------------------*/
 
 const countdownTarget = new Date(2026, 11, 14, 0, 0, 0).getTime();
-const timerElement = document.getElementById("timer");
+const timerElement = document.getElementById("timer"); 
 
 function updateCountdown() {
   const distance = countdownTarget - Date.now();
@@ -50,3 +45,11 @@ const countdownInterval = setInterval(updateCountdown, 1000);
 updateCountdown();
 
 /*---------------------------------------------------------countdown_end----------------------------------------------------------------*/
+/*-----------------------------------------------------------dark_mode------------------------------------------------------------------*/
+function light_dark_mode () {
+  var element = document.body;
+  element.classList.toggle("dark-mode");
+  console.log("Gebruiker heeft light/dark mode knop gedrukt.")
+}
+
+/*---------------------------------------------------------dark_mode_end----------------------------------------------------------------*/
