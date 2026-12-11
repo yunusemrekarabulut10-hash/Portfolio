@@ -6,6 +6,7 @@ function logo_alert() {
   console.log("Gebruiker probeert op de logo te klikken.")
 }
 
+/*------------------------------------------------------------countdown----------------------------------------------------------------*/
 const countdownTarget = new Date(2026, 11, 14, 0, 0, 0).getTime();
 const timerElement = document.getElementById("timer");
 
@@ -31,11 +32,15 @@ function updateCountdown() {
 const countdownInterval = setInterval(updateCountdown, 1000);
 updateCountdown();
 
+/*---------------------------------------------------------countdown_end----------------------------------------------------------------*/
+
 function light_dark_mode () {
   var element = document.body;
   element.classList.toggle("dark-mode");
   console.log("Gebruiker heeft light/dark mode knop gedrukt.")
 }
+
+
 
 const uur = new Date().getHours();
 
@@ -49,6 +54,8 @@ if (uur >= 6 && uur < 12) {
   alert("Goedenacht");
 }
 console.log("gebruiker begroet")
+
+
 
 function burger_menu() {
   var burger = document.getElementById("buttons")

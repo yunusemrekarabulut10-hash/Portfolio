@@ -1,5 +1,4 @@
 /*-------------------------------------------------------------------nav-------------------------------------------------------------------*/
-
 nav{
   display: flex;
   justify-content: space-around;
@@ -17,7 +16,24 @@ nav{
   border-radius: 100px;
 }
 
-#button_home{
+#burger_menu{
+  border: 0px;
+  background-color: lightgray;
+  font-size: 50px;
+  padding: 0px;
+}
+
+#timer{
+  font-size: 20px;
+  margin-top: 35px;
+}
+
+#buttons{
+  display: none;
+  justify-content: space-between;
+}
+
+#button_vaardigheden{
   height: 80px;
   width: 190px;
   margin-top: 10px;
@@ -28,7 +44,7 @@ nav{
   border-radius: 20px;
 }
 
-#button_home:hover{
+#button_vaardigheden:hover{
   background-color: lightskyblue;
   color: darkblue;
   border: 3px;
@@ -156,7 +172,8 @@ body{
   color: white;
 }
 
-.dark-mode nav{
+.dark-mode nav
+.dark-mode #burger_menu{
   background-color: darkgray;
 }
 
@@ -168,5 +185,9 @@ body{
 .dark-mode #alinea_werk,
 .dark-mode .alinea{
   background-color: lightgray;
+  color: black;
+}
+
+#timer{
   color: black;
 }

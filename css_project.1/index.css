@@ -314,12 +314,23 @@ body{
   color: white;
 }
 
+.dark-mode #title_projecten,
+.dark-mode #title_werk,
+.dark-mode #title_vissen{
+  color: white;
+}
+
 .dark-mode #alinea_over_mij,
 .dark-mode #section_hobbys{
 color: black;
 }
 
 .dark-mode footer,
-.dark-mode nav{
+.dark-mode nav,
+.dark-mode #burger_menu{
   background-color: darkgray;
+} 
+
+#timer{
+  color: black;
 } 
