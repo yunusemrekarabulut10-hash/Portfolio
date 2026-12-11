@@ -1,3 +1,7 @@
+body {
+ margin: 0px;
+}
+
 /*---------------------------------------------------------------navbar------------------------------------------------------------------*/
 
 nav{
@@ -15,6 +19,22 @@ nav{
   width: 100px;
   height: 100px;
   border-radius: 100px;
+}
+
+#burger_menu{
+  border: 0px;
+  background-color: lightgray;
+  font-size: 50px;
+  padding: 0px;
+}
+
+#timer{
+  font-size: 20px;
+  margin-top: 35px;
+}
+
+#buttons{
+  display: none;
 }
 
 #button_home{
@@ -205,11 +225,7 @@ footer{
     z-index: 100;
   }
 
-  #button_home,
-  #button_vaardigheden,
-  #button_uitkomst,
-  #button_contact,
-  #light-dark-mode{
+  .buttons{
     box-sizing: border-box;
     width: 300px;
     height: 55px;

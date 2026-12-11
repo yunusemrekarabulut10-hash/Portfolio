@@ -11,23 +11,29 @@
 <nav>
   <img onclick="logo_alert()" src="images/logo.png" alt="logo" id="logo" cursor="pointer">
 
-  <a href="index.html" title="home" target="_self" cursor="pointer">
-  <button id="button_home">home</button>
-  </a>
+  <p id="timer"></p>
 
-  <a href="vaardigheden.html" title="vaardigheden" target="_self" cursor="pointer">
-  <button id="button_vaardigheden" class="button_color">vaardigheden</button> 
-  </a>
+  <button id="burger_menu" onclick="burger_menu()">☰</button>
 
-  <a href="uitkomst.html" title="uitkomst" target="_self" cursor="pointer">
-  <button id="button_uitkomst" class="button_color">uitkomst</button>
-  </a>
+  <div id="buttons">
+    <a href="index.html" title="home" target="_self" cursor="pointer">
+    <button id="button_home">home</button>
+    </a>
 
-  <a href="contact.html" title="contact" target="_self" cursor="pointer">
-  <button id="button_contact" class="button_color">contact</button>
-  </a>
+    <a href="vaardigheden.html" title="vaardigheden" target="_self" cursor="pointer">
+    <button id="button_vaardigheden" class="button_color">vaardigheden</button> 
+    </a>
 
-  <button onclick="light_dark_mode()" title="light/dark mode" id="light-dark-mode" class="button_color" cursor="pointer">light/dark mode</button> 
+    <a href="uitkomst.html" title="uitkomst" target="_self" cursor="pointer">
+    <button id="button_uitkomst" class="button_color">uitkomst</button>
+    </a>
+
+    <a href="contact.html" title="contact" target="_self" cursor="pointer">
+    <button id="button_contact" class="button_color">contact</button>
+    </a>
+
+    <button onclick="light_dark_mode()" title="light/dark mode" id="light-dark-mode" class="button_color" cursor="pointer">light/dark mode</button>
+  </div>
 </nav> 
 
 <header>
