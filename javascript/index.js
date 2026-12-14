@@ -1,6 +1,37 @@
 /*-------------------------------------------------------------cookies-----------------------------------------------------------------*/
-alert("deze website maakt gebruik van cookies door op ok te klikken ga je akkoord.")
-console.log("Gebruiker accepteert cookies.")
+function setCookie(cname, cvalue, exdays) {
+  const d = new Date();
+  d.setTime(d.getTime() + (exdays * 24 * 60 * 60 * 1000));
+  let expires = "expires="+d.toUTCString();
+  document.cookie = cname + "=" + cvalue + ";" + expires + ";path=/";
+}
+
+function getCookie(cname) {
+  let name = cname + "=";
+  let decodedCookie = decodeURIComponent(document.cookie);
+  let ca = decodedCookie.split(';');
+  for(let i = 0; i < ca.length; i++) {
+    let c = ca[i];
+    while (c.charAt(0) == ' ') {
+      c = c.substring(1);
+    }
+    if (c.indexOf(name) == 0) {
+      return c.substring(name.length, c.length);
+    }
+  }
+  return "";
+}
+
+function checkCookie() {
+  let user = getCookie("cookies");
+  if (user != "") {
+  } else {
+    user = prompt("accepteer u cookies?", "");
+    if (user != "" && user != null) {
+      setCookie("cookies", user, 365);
+    }
+  }
+}
 
 /*-----------------------------------------------------------cookies_end---------------------------------------------------------------*/
 /*------------------------------------------------------------logo_alert---------------------------------------------------------------*/
@@ -41,7 +72,12 @@ updateCountdown();
 function light_dark_mode () {
   var element = document.body;
   element.classList.toggle("dark-mode");
+  localStorage.setItem("darkMode", element.classList.contains("dark-mode"));
   console.log("Gebruiker heeft light/dark mode knop gedrukt.")
+}
+
+if (localStorage.getItem("darkMode") === "true") {
+  document.body.classList.add("dark-mode");
 }
 
 /*---------------------------------------------------------dark_mode_end----------------------------------------------------------------*/

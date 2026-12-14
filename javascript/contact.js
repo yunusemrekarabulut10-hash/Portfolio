@@ -36,7 +36,12 @@ updateCountdown();
 function light_dark_mode () {
   var element = document.body;
   element.classList.toggle("dark-mode");
+  localStorage.setItem("darkMode", element.classList.contains("dark-mode"));
   console.log("Gebruiker heeft light/dark mode knop gedrukt.")
+}
+
+if (localStorage.getItem("darkMode") === "true") {
+  document.body.classList.add("dark-mode");
 }
 
 /*---------------------------------------------------------dark_mode_end----------------------------------------------------------------*/

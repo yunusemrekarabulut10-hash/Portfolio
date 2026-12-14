@@ -147,16 +147,90 @@ footer{
 
 /*----------------------------------------------------------------end_footer-------------------------------------------------------------*/
 
-@media(min-width: 1500px){
-  nav{
-    display: flex;
+@media (max-width: 700px) {
+  nav {
     flex-direction: column;
-    margin-bottom: 10px;
-    background-color: lightgray;
-    border-radius: 5px;
-    position: sticky;
-    top: 0;
-    z-index: 100;
+    align-items: center;
+    gap: 10px;
+  }
+
+  #logo {
+    width: 70px;
+    height: 70px;
+  }
+
+  #timer {
+    margin: 0;
+  }
+
+  #buttons {
+    box-sizing: border-box;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+
+  #buttons a {
+    width: min(300px, calc(100% - 24px));
+  }
+
+  #buttons a button,
+  #light-dark-mode {
+    box-sizing: border-box;
+    width: 100%;
+    height: 55px;
+    margin: 0;
+  }
+
+  #title_main,
+  #title_werk,
+  #title_school,
+  #title_skills,
+  #title_coderen {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  #title_main {
+    font-size: clamp(32px, 9vw, 48px);
+  }
+
+  .section {
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    padding: 0 12px;
+  }
+
+  #foto,
+  #alinea_werk,
+  .alinea {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 500px;
+  }
+
+  #foto {
+    height: auto;
+  }
+
+  #alinea_werk,
+  .alinea {
+    height: auto;
+  }
+
+  footer {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-top: 50px;
+    padding: 12px;
+    text-align: center;
+  }
+
+  #footer_links {
+    align-items: center;
   }
 }
 
@@ -173,7 +247,7 @@ body{
   color: white;
 }
 
-.dark-mode nav
+.dark-mode nav,
 .dark-mode #burger_menu{
   background-color: darkgray;
 }
